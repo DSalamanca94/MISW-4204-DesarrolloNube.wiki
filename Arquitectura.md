@@ -41,7 +41,7 @@ La arquitectura busca beneficiar la escalabilidad permitiéndole al sistema trab
 * **Flask**==2.3.3
 * Flask-APScheduler==1.13.0
 * Flask-Cors==4.0.0
-* Flask-JWT-Extended==4.5.3
+* **Flask-JWT-Extended**==4.5.3
 * **Flask-RESTful**==0.3.10
 * **Flask-SQLAlchemy**==3.1.1
 * future==0.18.3
