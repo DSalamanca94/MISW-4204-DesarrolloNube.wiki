@@ -9,3 +9,7 @@
 |Diego Alejandro Correa Díaz |d.corread@uniandes.edu.co|
 |Julio Cárdenas Sotelo |jc.cardenass12@uniandes.edu.co|
 |Luz Stella Ochoa Marin|ls.ochoa@uniandes.edu.co |
+
+
+# Entregas
+- [Video Entrega 1](https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/EeaKM7B_JxhMs_vx-m1SdycBn4SiU-55P_A8fBbyorDT_Q?e=ISCyUb)
