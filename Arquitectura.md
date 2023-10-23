@@ -68,4 +68,14 @@ La arquitectura busca beneficiar la escalabilidad permitiéndole al sistema trab
 * wcwidth==0.2.8
 * Werkzeug==3.0.0
 
+### Blockers
+
+* Uso de Redis en un mismo contenedor de Docker.
+* Uso de Colas de Mensaje.
+* Creacion de Microservicios que esten sincronizados.
+
+### Siguientes Pasos
+
+* Implementar el servicio de conversion.
+* Conectar los ervicios para que esten comunicdos.
 
