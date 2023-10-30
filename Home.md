@@ -17,4 +17,4 @@
 - [Video Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_cardenass12_uniandes_edu_co/Ea542stgm4dDu5YD_PO9miwBAQZQ4fUgSCg2EmeARfLnyg)
 ## Documentos
 - [Escenario y Pruebas de Estres API REST y Batch.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13065895/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
-[Arquitectura, conclusiones y consideraciones.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13200908/Arquitectura.conclusiones.y.consideraciones.pdf)
+- [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13200908/Arquitectura.conclusiones.y.consideraciones.pdf)
