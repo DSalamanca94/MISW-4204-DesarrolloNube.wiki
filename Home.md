@@ -11,6 +11,9 @@
 |Luz Stella Ochoa Marin|ls.ochoa@uniandes.edu.co |
 
 
-# Entregas
+### Entregas
+## Videos
 - [Video Entrega 1](https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/EeaKM7B_JxhMs_vx-m1SdycBn4SiU-55P_A8fBbyorDT_Q?e=ISCyUb)
+- [Video Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_cardenass12_uniandes_edu_co/Ea542stgm4dDu5YD_PO9miwBAQZQ4fUgSCg2EmeARfLnyg)
+## Documentos
 - [Escenario y Pruebas de Estres API REST y Batch.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13065895/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
