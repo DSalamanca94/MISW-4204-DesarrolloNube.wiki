@@ -20,3 +20,6 @@
 ## Documentos
 - [Escenario y Pruebas de Estres API REST y Batch.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13065895/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 - [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13200908/Arquitectura.conclusiones.y.consideraciones.pdf)
+- Entrega 3: [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13331434/Arquitectura.conclusiones.y.consideraciones.pdf)
+
+
