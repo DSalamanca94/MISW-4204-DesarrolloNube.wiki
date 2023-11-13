@@ -8,6 +8,14 @@
 
 ![ArquitecturaWeb](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/assets/124537880/44dcd7d8-486c-420a-9539-25d44eddc0da)
 
+### Diagrama Auto-scaling (componentes)
+<img width="431" alt="11" src="https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/assets/124537880/d43b64aa-776d-4962-8558-26f1c1c3c9a2">
+
+### Diagrama
+<img width="476" alt="22" src="https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/assets/124537880/2542308a-e612-4fe4-85ff-01828d2036c8">
+ Auto-scaling (despliegue)
+
+
 ### Informacion de la Arquitectura
 
 Para la arquitectura de la solución se dispuso de un modelo de servicios que centra las solicitudes a través del uso de un API. 
