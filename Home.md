@@ -15,7 +15,7 @@
 ## Videos
 - [Video Entrega 1](https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/EeaKM7B_JxhMs_vx-m1SdycBn4SiU-55P_A8fBbyorDT_Q?e=ISCyUb)
 - [Video Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_cardenass12_uniandes_edu_co/Ea542stgm4dDu5YD_PO9miwBAQZQ4fUgSCg2EmeARfLnyg)
-- [Video Entrega 3](https://uniandes-my.sharepoint.com/:v:/r/personal/d_salamancaz_uniandes_edu_co/Documents/Grabaciones/Call%20with%20Diego%20and%202%20others-20231112_234731-Meeting%20Recording.mp4?csf=1&web=1&e=c8SGWy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+- [Video Entrega 3](https://uniandes my.sharepoint.com/:v:/r/personal/d_salamancaz_uniandes_edu_co/Documents/Grabaciones/Call%20with%20Diego%20and%202%20others-20231112_234731-Meeting%20Recording.mp4?csf=1&web=1&e=c8SGWy&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 ## Documentos
 - [Escenario y Pruebas de Estres API REST y Batch.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13065895/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 - [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/files/13200908/Arquitectura.conclusiones.y.consideraciones.pdf)
