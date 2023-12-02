@@ -17,8 +17,9 @@
 ### Diagrama Auto-scaling - Pub/Sub (despliegue) 
 <img width="366" alt="Captura de pantalla 2023-11-19 201824" src="https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/assets/124537880/f816e80e-8da6-4131-869d-5566770a9208">
 
-
-
+### Diagrama Auto-scaling - Pub/Sub - Cloud Run (despliegue) 
+<img width="394" alt="Captura de pantalla 2023-12-01 195039" src="https://github.com/DSalamanca94/MISW-4204-DesarrolloNube/assets/124537880/754338cd-183e-471a-a517-21570275af0a">
+ 
 ### Informacion de la Arquitectura
 
 Para la arquitectura de la solución se dispuso de un modelo de servicios que centra las solicitudes a través del uso de un API. 
